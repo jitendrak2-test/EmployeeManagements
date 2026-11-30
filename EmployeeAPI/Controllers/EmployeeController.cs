@@ -5,7 +5,7 @@ using System.Threading.Tasks;
 using EmployeeAPI.Models;
 using Microsoft.AspNetCore.Mvc;
 
-namespace EmployeeAPI.Contollers
+namespace EmployeeAPI.Controllers
 {
     [ApiController]
     [Route("api/[controller]")]
