@@ -1,0 +1,23 @@
+EmployeeManagements
+______________________________________________
+
+SQL Server.
+server name-shaileysqlserver
+server admin login-shaileyadmin
+server password-sserver@123
+
+
+->Database created name-ShaileyDB
+
+_______________________________________________
+FullStack Angular with CoreWebAPI(two opts:-Local SQL Server , Azure)
+
+D:\EmployeeManagements
+
+connection string (Azure)
+
+Server=tcp:shaileysqlserver.database.windows.net,1433;Initial Catalog=ShaileyDB;Persist Security Info=False;User ID=shaileyadmin;Password=sserver@123;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;
+
+connection string (Local)
+
+dotnet ef dbcontext scaffold "Data Source=DESKTOP-SUE2LBG\\SQLEXPRESS;Integrated Security=True;Persist Security Info=False;Pooling=False;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=True;initial catalog=EmployeeDB;" Microsoft.EntityFrameworkCore.SqlServer -o Models 
